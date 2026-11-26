@@ -1,0 +1,26 @@
+# OSINT Investigation — VirtualWorks Task 5
+
+**Internship:** Ethical Hacking (VirtualWorks)  
+**Task ID:** `task5`  
+**Topic:** Open Source Intelligence (OSINT) & Digital Footprint Analysis
+
+---
+
+## 1. Objective & Scope
+Open Source Intelligence (OSINT) involves collecting, correlating, and analyzing publicly available information to understand an organization's or target's external digital footprint and potential exposure—without unauthorized access, intrusion, or intrusive scanning.
+
+- **Ethical & Legal Boundary:** Only collect information from publicly accessible sources and respect terms of service, privacy laws, and authorization boundaries.
+
+---
+
+## 2. OSINT Collection & Analysis Workflow
+1. **Define Target & Scope:** Identify the target domain, brand, or public handle under investigation.
+2. **Passive Footprinting:** Collect public DNS records (`A`, `AAAA`, `MX`, `NS`, `TXT`), public registration/RDAP data, and certificate transparency logs.
+3. **Digital Footprint & Exposure Review:** Check email security policies (such as SPF/DMARC TXT records), public web presence, and exposed metadata.
+4. **Correlation & Risk Assessment:** Connect findings into a clear summary highlighting external visibility, misconfigurations, or social-engineering/phishing exposure.
+
+---
+
+## 3. Passive OSINT Helper Script
+
+See [`passive_osint_check.py`](./passive_osint_check.py) for a non-intrusive Python script that queries public DNS records, RDAP domain registration info, and `crt.sh` certificate transparency entries for a domain.
